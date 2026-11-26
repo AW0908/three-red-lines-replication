@@ -13,3 +13,11 @@ for step in 00_setup.R 01_clean.R 01b_extend.R t008_power.R 02_estimate.R 04_rob
 done
 
 echo "Done: outputs/ rebuilt."
+
+# T098 research extensions follow the historical build in this order:
+# 26_identification.R -> 27_honest_sensitivity.R (requires t078_setup.R) ->
+# 28_contract_trace.R -> 29_window_regression.R -> 29b_cashflow_download.py ->
+# 30_mi_inflow.R. Scripts 28 and 30 are inspection copies; none of these extensions runs automatically.
+# Withheld licensed Wind data, other inputs and historical guards prevent a public rebuild.
+# The 29a/29b archive names must be restored in a separate private checkout; 28 and 30
+# also contain redactions and stop deliberately. The downloader requires network access.

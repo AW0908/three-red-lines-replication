@@ -1,0 +1,31 @@
+## Rolle: data (declared=codex, effective=codex, high, Modell=Provider-Standard) – VERDICT: ESCALATE
+
+
+## Befunde
+
+[number withheld]. **Der historische Integritätsabgleich ist bei geschützten analytischen Dateien und einer Karteneingabe fehlgeschlagen.** `replication/outputs/tables/t080_validation.csv` meldet [number withheld] geänderte oder fehlende Dateien. Darunter sind `replication/code/28_contract_trace.R`, mehrere T079-Ergebnistabellen und die Eingabe `t079_retrieval_queue.csv`; die alten und aktuellen Hashes stehen in `t080_historical_differences.csv`. Der zusätzliche Vergleich ordnet alle [number withheld] Abweichungen zeitlich vor den Beginn der aktuellen Worker-Bearbeitung ein. Die im Auftrag mitgeteilte separate Prüfung meldet für die sieben Karteneingaben seit Beginn der aktuellen Ausführung keine Änderung. **Eine Änderung durch diesen Worker ist damit nicht belegt; die Bedeutung der älteren Abweichungen und die Vergleichbarkeit mit der ursprünglichen Baseline bleiben aber eine Integritätsfrage für den PI.** Insbesondere ist die spätere T079-Abnahme vom [number withheld]. November in `state/approvals.log` zu berücksichtigen; sie klärt nicht für jede dieser [number withheld] Dateien automatisch die T080-Baseline.
+
+[number withheld]. **Die verlangte vollständige Such- und Zugriffshistorie ist nicht belegt.** `evidence_note.md:25–29` dokumentiert fehlende frühe Rohantworten und die fehlende Queryliste der ersten Runde. Auch lassen sich die aggregierten Ergebnisse späterer Runden nicht zuverlässig einzelnen Queries zuordnen; der historische Zielfreeze folgte der ersten Discovery. `revalidate_worker.py:131–141` kennzeichnet diese Lücken ausdrücklich. Für alle acht Ziele stehen Ergebnisse in `t080_worker_target_results.csv`, aber der Nachweis einer vollständigen, zielbezogenen Suche fehlt. Die aktuelle Sitzung führte laut Protokoll keine Netzsuche aus.
+
+[number withheld]. **Der Kartenbefehl liefert keinen erfolgreichen Validierungsabschluss.** Der Helper schreibt seine Prüftabellen und gibt bei den [number withheld] Integritätsabweichungen Exit [number withheld] zurück (`t080_public_sources.py:101–129`). Die dokumentierte bytegleiche Wiederholung von elf Tabellen in `offline_reproducibility.json` belegt die Stabilität der berichteten Ausgaben, beseitigt den fehlgeschlagenen Integritätstest aber nicht.
+
+[number withheld]. **Die Dokumenten- und Betragsabgrenzung ist teilweise unabhängig nachvollziehbar, jedoch nicht vollständig quellengeprüft.** Ein eigener lesender Hash-, Größen- und PDF-Kopfvergleich ergab für alle [number withheld] Manifestdateien Übereinstimmung. Die acht eingefrorenen Zielzeilen entsprechen der aktuellen T079-Queue. Rechnerisch ergeben [number withheld] plus [number withheld] genau [number withheld] RMB. Die sechs gespeicherten CIFI-Textauszüge enthalten jeweils den Vorbehalt zur Anpassung anhand der Investitionsrendite. Diese Kontrollen bestätigen weder eigenständig sämtliche Seitenlesarten noch eine Zahlung oder Vertragsgültigkeit.
+
+## Abnahmekriterien
+
+[number withheld]. **Acht Ziele, vollständiges Such-/Zugriffsprotokoll und ausdrückliches Ergebnis: nicht erfüllt.** Acht Ergebniszeilen und offene Restlücken sind vorhanden; die vollständigen historischen Queries und Antworten fehlen. Beleg: `t080_worker_target_results.csv`, `evidence_note.md:25–29`.
+
+[number withheld]. **Verwendete amtliche Originale, Provenienz, Prüfsummen, Seiten/Auszüge und Dubletten: nicht vollständig prüfbar.** Alle [number withheld] lokalen Dateien stimmen unabhängig mit den Manifest-Hashes und -Größen überein; das Manifest bezeichnet neun als vorhandene Duplikate. Die Evidenztabelle enthält Seiten und Auszüge. Die amtliche Herkunft und sämtliche Seitenlesarten wurden in diesem Review ohne Netz und ohne vollständige Einzelprüfung der Originalseiten nicht abschließend verifiziert.
+
+[number withheld]. **Zahlungen, Zusagen, Gegenleistungen und Registrierung unterscheiden; Wirtschaftsjahr und Vertragsgültigkeit: teilweise belegt, insgesamt nicht vollständig geprüft.** Die Evidenztabelle trennt insbesondere geplante Zeichnungen, den berichteten FY2[number withheld]-Gesamtbetrag und die ungeklärte individuelle Zahlungszuordnung; Vertragsgültigkeit und fehlende Bedingungen bleiben als ungeklärt gekennzeichnet (`revalidate_worker.py:52–97`). Eine vollständige Prüfung aller Originalstellen und Transaktionsarten war hier nicht möglich.
+
+[number withheld]. **Geschützte Dateien unverändert; operative Logs getrennt; Offline-Wiederholung deterministisch: nicht erfüllt beziehungsweise zur historischen Abweichung PI-Entscheidung erforderlich.** Der historische Abgleich meldet [number withheld] Abweichungen. Die aktuelle Worker-Sitzung und die historischen Veränderungen sind zeitlich zu unterscheiden; der Kartenbefehl endet dennoch mit Exit [number withheld]. Die protokollierte Wiederholung meldet elf identische Tabellen. Separate Angaben zum append-only Log stehen in `evidence_note.md:42`.
+
+[number withheld]. **Englisches Memo und deutscher Bericht ohne unzulässige Schätzungen oder Kausalaussagen: Datenabgrenzung teilweise belegt; Textbewertung nicht meine Rolle.** Das Memo kennzeichnet fehlende Zahlungs- und Vertragsbelege sowie `PI_verification=pending` (`evidence_note.md:3–31`). Eine vollständige sprachliche und inhaltliche Textprüfung obliegt der zuständigen Rolle.
+
+## Nicht geprüft
+
+- Keine Live-Recherche, kein erneuter Abruf und keine Ausführung der beiden ausgabeschreibenden Skripte: Der Reviewauftrag erlaubt ausschließlich lesende Befehle ohne Netz oder Schreibnebenwirkungen.
+- Nicht jede zitierte Seite wurde unabhängig am gerenderten Original visuell geprüft. Die behaupteten visuellen Kontrollen des Workers ersetzen diese Prüfung nicht.
+- Panelaufbereitung, Merges, RL-Kennzahlen, Imputationen und Fallzahlen sind für diese auf Dokumentenbeschaffung gerichtete Karte nicht Gegenstand der vorliegenden Datenprüfung.
+- Die frische Sitzung bietet Prozessunabhängigkeit. Eine gleiche Modellfamilie wie beim Codex-Worker ist möglich; korrelierte Lese- und Interpretationsfehler bleiben daher möglich.

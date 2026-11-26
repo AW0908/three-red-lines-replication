@@ -74,18 +74,24 @@ T073,"Public replication archive (public_release/) – code, non-Wind data, outp
 T074,"Hong Kong control group, part [number withheld] – roster and download script for HK-listed non-developers (balance sheets [number withheld]H2–[number withheld]H2), pre-registered estimation plan",original English,DELIVERED,tasks/T074.md
 T076,"Hong Kong control group, part [number withheld] – pre-registered HK difference-in-bunching, integration into proposal text and appendix",original English,DELIVERED,tasks/T076.md
 T077,"Identification extension — within-market dynamic window probabilities, triple contrast and bounded-trend sensitivity",original English,DELIVERED,tasks/T077.md
-T078,HonestDiD dependency setup and relative-magnitude sensitivity of the T077 dynamic Z contrasts,original English,APPROVED,tasks/T078.md
-T079,Largest minority-interest increases — amount-based local contract tracing and explicit missing-evidence ledger,original English,APPROVED,tasks/T079.md
-T080,Targeted official-source retrieval — Huafa/Haichuan payments and CIFI return-adjustment/closing evidence,original English,APPROVED,tasks/T080.md
+T078,HonestDiD dependency setup and relative-magnitude sensitivity of the T077 dynamic Z contrasts,original English,DELIVERED,tasks/T078.md
+T079,Largest minority-interest increases — amount-based local contract tracing and explicit missing-evidence ledger,original English,DELIVERED,tasks/T079.md
+T080,Targeted official-source retrieval — Huafa/Haichuan payments and CIFI return-adjustment/closing evidence,original English,DELIVERED,tasks/T080.md
 T081,Revise identification claims and theory-to-evidence mapping in the proposal,original English,DELIVERED,tasks/T081.md
 T082,"Replication package to the accepted T076 state — HK control in the build without proposal side effects, environment, README, private combined script",original English,DELIVERED,tasks/T082.md
 T083,"Window probability as a two-way fixed-effects regression (A and HK separately), reconciliation with the DR-DiD, and seed stability of the T077 inference",original English,DELIVERED,tasks/T083.md
 T084,"Public archive refresh — accepted replication state (incl. HK control, T082) plus the full research-process record (agents, cards, reviews, decisions, AI log, Obsidian vault)",original English,DELIVERED,tasks/T084.md
-T085,"Text — identification core of the proposal: main window regression (T083), dynamics and T078 sensitivity in Sections [number withheld] and [number withheld] within the [number withheld]-page limit",original English,not recorded,tasks/T085.md
-T086,"Text — conclusion and final-paper plan aligned with T079/T080 (three coverage measures), AI-use appendix for [number withheld]–[number withheld] November, open PI notes",original English,not recorded,tasks/T086.md
-T087,"Submission check of the first draft — formal compliance, number audit against accepted outputs, references, layout, archive link, final PDF",original English,not recorded,tasks/T087.md
+T085,"Text — identification core of the proposal: main window regression (T083), dynamics and T078 sensitivity in Sections [number withheld] and [number withheld] within the [number withheld]-page limit",original English,DELIVERED,tasks/T085.md
+T086,"Text — conclusion and final-paper plan aligned with T079/T080 (three coverage measures), AI-use appendix for [number withheld]–[number withheld] November, open PI notes",original English,PLAN,tasks/T086.md
+T087,"Submission check of the first draft — formal compliance, number audit against accepted outputs, references, layout, archive link, final PDF",original English,DELIVERED,tasks/T087.md
 T088,"Minority capital inflows from the cash-flow statement — download, flow construction, simple DiD and event study",original English,DELIVERED,tasks/T088.md
 T089,"Beyond issuer filings — AI-assisted extraction of minority-equity terms from bond prospectuses, rating reports and court judgments (pilot on the T079 sample)",original English,not recorded,tasks/T089.md
 T090,"Circumstantial indicators of debt-like minority equity (""red flags"") — profit-share gap, minority payouts, implied financing cost, MI growth without cash; validation on coded cases",original English,DELIVERED,tasks/T090.md
 T091,"Public repository — final, readable structure on top of T084 (README with results map, folder indexes, tidy root, audit merged into process/), built by the release tools",original English,DELIVERED,tasks/T091.md
 T092,"Static English snapshot of the team dashboard for the public repository (process view, no live server, no terminal log)",original English,not recorded,tasks/T092.md
+T093,"Public website — replace the plain start page docs/index.html with the approved design (generated, data from archived files only)",original English,DELIVERED,tasks/T093.md
+T094,Website polish — scroll motion and remaining language fixes in the approved template (no content change),original English,DELIVERED,tasks/T094.md
+T095,"Did developers that met RL1 through minority equity default more often? Onshore defaults and extensions (Wind, [number withheld] Nov) and delisting by compliance route",original English,DELIVERED,tasks/T095.md
+T096,"Website — AI runs and tokens page (aggregated, English) and animated agent architecture; replaces T092",original English,DELIVERED,tasks/T096.md
+T097,"English sweep of the public repository — code comments, data notes, READMEs; English guide and card index for the German process record",original English,DELIVERED,tasks/T097.md
+T098,"Archive and website to the submitted proposal — results map for every main-text result, new accepted analyses, descriptive framing on the website, process record through [number withheld] November",original English,APPROVED,tasks/T098.md

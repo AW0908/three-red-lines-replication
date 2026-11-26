@@ -43,3 +43,16 @@ Historical filenames are preserved for the audit trail. Dependencies are conserv
 | [provenance/t007_r_setup_check.R](provenance/t007_r_setup_check.R) | Check the R environment and estimation tools using simulated data. | docs/provenance/t007_* (simulation environment check) | Context and Data: source acquisition / audit | no |
 | [t008_power.R](t008_power.R) | Assess pre-policy placebo precision and minimum detectable effects. | outputs/tables/t008_* and outputs/figures/t008_*; t019_* | Supplementary precision diagnostics outside current displays | yes |
 | [theme_proposal.R](theme_proposal.R) | Define the deterministic base-graphics theme for publication figures. | theme definitions only | Shared setup / figure formatting | no |
+
+## T098 accepted extensions
+
+The archived order is 26 identification, 27 sensitivity (after t078 setup), 28 contract trace, 29 window regression, 29b cash-flow acquisition, then 30 inflows. These are not added to the executable default build. All analyses require withheld data or project context; licensed Wind observations are not supplied. The downloader additionally needs network access. The window script keeps its original filename for its self-hash; the downloader is named 29b to distinguish the two original prefixes. The 28 and 30 scripts have firm identifiers redacted and deliberately stop; they are inspection copies, not executable reproductions. The downloader has one example identifier removed from a comment. Historical integrity guards and missing inputs remain unresolved. The setup script installs packages and is not run by the archive.
+
+| Script | Purpose |
+|---|---|
+| [27_honest_sensitivity.R](27_honest_sensitivity.R) | HonestDiD sensitivity |
+| [t078_setup.R](t078_setup.R) | Isolated package setup; network needed |
+| [28_contract_trace.R](28_contract_trace.R) | Contract coverage; redacted inspection copy |
+| [29_window_regression.R](29_window_regression.R) | Window regression; original filename preserved |
+| [29b_cashflow_download.py](29b_cashflow_download.py) | Cash-flow retrieval; example redacted |
+| [30_mi_inflow.R](30_mi_inflow.R) | Inflow analysis; redacted inspection copy |

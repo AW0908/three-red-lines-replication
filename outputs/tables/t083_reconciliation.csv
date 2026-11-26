@@ -1,0 +1,6 @@
+"step","period","method","estimate_pp","ci_low_pp","ci_high_pp","interval_method","developers","controls","firms","observations","regression_rows"
+"a","T077 all 11 estimation dates","TWFE, no covariates",5.69237588652482,0.00891650881995679,11.3758352642297,"firm-cluster t interval",80,752,832,9152,9152
+"b","main","two-period LPM, no covariates",2.49999999999999,-6.21402833342629,11.2140283334263,"firm-cluster t interval",80,752,832,1664,1664
+"c","average","two-period LPM, no covariates",5.69237588652481,0.00891482619616371,11.3758369468535,"firm-cluster t interval",80,752,832,9152,1664
+"d","average","period averages, T066 retained sample, no covariates",5.80872011251757,0.0433437594599385,11.5740964655752,"firm-cluster t interval",79,711,790,8690,1580
+"e","average","T066 improved DR-DiD, existing covariates",-6.04536900572122,-16.9819248959593,6.31458798482143,"accepted T066 whole-firm percentile bootstrap",79,711,790,8690,1580

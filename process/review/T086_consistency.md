@@ -1,0 +1,29 @@
+## Rolle: consistency (declared=codex, effective=codex, high, Modell=Provider-Standard) – VERDICT: REWORK
+
+
+## Befunde
+
+[number withheld]. **Das Fazit beschreibt den Vergleich als Niveauunterschied, obwohl der ausgewiesene Output einen Unterschied der Veränderungen misst.** In `proposal/sections/07_conclusion.tex:6` steht, Entwickler würden nach der Politik stärker unter der Schwelle bunching zeigen als Kontrollfirmen. Die herangezogene Tabelle `replication/outputs/tables/t076_hk_control.csv` weist dagegen `A_delta_delta_b`, `HK_delta_delta_b` und `market_matched_delta_delta_b` aus: Unterschiede zwischen den Vorher-nachher-Veränderungen der Entwickler und der jeweiligen Kontrollen. Auch `proposal/sections/06_preliminary_analysis.tex:18` bezeichnet die Größen als Kontraste und nennt die Annahme vergleichbarer kontrafaktischer Veränderungen. Die Formulierung im Fazit sollte den Unterschied der Veränderungen benennen; sonst kann sie als Aussage über einen unmittelbaren Niveauvergleich gelesen werden.
+
+[number withheld]. **Die Kartenanforderungen zum Fazit stehen weiterhin in Spannung zueinander.** `tasks/T086.md:103` verlangt die drei Grenzen im Fazit, darunter den möglichen zusätzlichen Informationszugang der Aufsicht; der ursprüngliche Schritt [number withheld] verlangt außerdem den Registerhinweis. Rework [number withheld] erlaubt ausdrücklich, beide Hinweise zur Einhaltung des Seitenlimits in dieser Reihenfolge zu streichen (`tasks/T086.md:268–272`). Sie fehlen im Ergebnis (`proposal/sections/07_conclusion.tex:6–10`); der Aufsichtshinweis steht weiterhin in der Einleitung (`proposal/sections/01_introduction.tex:13`). Das ist keine eigenmächtige Kürzung des Workers, aber das ältere Kriterium ist wörtlich nicht vollständig erfüllt. Der Co-PI sollte die Spannung bei der Entscheidung über die Abnahme ausdrücklich berücksichtigen.
+
+## Abnahmekriterien
+
+- **[number withheld] – Dokumentplan und keine „[number withheld] checks“: teilweise belegt erfüllt.** Das Fazit nennt laufende Beschaffung von Kapitalprüfungsberichten und Abrechnungsunterlagen und keine [number withheld] Prüfungen (`07_conclusion.tex:10`). Die ursprüngliche Vorgabe ohne T079-Zahlen ist durch die bedingte Regel und die späteren Reworks überholt: T079 und T080 waren vor T086 abgenommen (`state/approvals.log:339–341`); Rework [number withheld] nennt die T079-Zahlen ausdrücklich. Der ursprünglich verlangte Registerhinweis fehlt aufgrund der zugelassenen Kürzung.
+
+- **[number withheld]a – Kernaussage, Evidenzkette und Grenzen: nicht vollständig erfüllt.** Die drei Evidenzglieder und die Einordnung unbekannter Vertragsbedingungen sind vorhanden; zum Vergleich mit Kontrollen siehe Befund [number withheld]. Zum fehlenden Aufsichtshinweis im Fazit und zur ausdrücklichen Kürzungserlaubnis siehe Befund [number withheld]. Die Aussage zum bestehenden Finanzierungsmodell wurde in Rework [number withheld] ebenfalls gegenüber der älteren Rahmung gekürzt.
+
+- **[number withheld]b – Beitrag in Einleitung und Fazit: belegt erfüllt.** Beide Abschnitte nennen die mechanische Abhängigkeit von Minderheitskapital und die Offenlegung der Vertragsbedingungen als Mess- und Beobachtbarkeitsbeiträge; die Einleitung grenzt sie von kausalen Politikeffekten ab und fügt im Beitragsabsatz keine Zahl hinzu (`01_introduction.tex:13`, `07_conclusion.tex:6`).
+
+- **[number withheld] – KI-Anhang und Abfolge der Arbeiten: teilweise belegt erfüllt.** Der Anhang unterscheidet ursprüngliche Läufe außerhalb des Skripts, spätere reguläre Bearbeitung, getrennte Reviews und gestaffelte Abnahme bis [number withheld]. November (`proposal/appendix/ai_use.tex:39`). Die Abnahmen von T077–T081 sind im Freigabelog dokumentiert; der Herkunftsbericht beschreibt die ursprüngliche Umgehung des Skripts. Die Aussage zur Prozessunabhängigkeit und möglichen gemeinsamen Modellfehlern steht in `ai_use.tex:45`. Die vollständige Belegtreue aller historischen Angaben im Anhang wurde nicht abschließend geprüft.
+
+- **[number withheld] – Zahlen, offene Angaben und Umfang: teilweise belegt erfüllt.** Die geprüften Fazitzahlen stimmen mit den angegebenen Outputs überein: [number withheld] klassifizierbare von [number withheld] Transaktionen; κ = [number withheld], gerundet [number withheld] Prozent; sowie sieben Firmenjahre, [number withheld] Prozent und rund RMB [number withheld] Milliarden (`t047_coding.csv`, `t055_kappa_break_even.csv`, `t079_coverage.csv`). Ausstehende Quellenprüfung ist markiert. Der AUX-Eintrag setzt `sec:main_end` auf Seite [number withheld]; das Build-Log meldet eine Schriftform-Ersetzung. Zur Formulierung des Kontrollvergleichs siehe Befund [number withheld]. Die unabhängige Prüfung des Builds als technische Ausführung ist nicht meine Rolle.
+
+- **[number withheld] – Schreibbereich und Overleaf-Abgleich: nicht meine Rolle.** Laut übergebenem Skriptbefund wurden außerhalb des Schreibbereichs keine Projektdateien geändert; der übergebene Proposal-Diff zeigt Änderungen in Anhang, Einleitung und Fazit. Daraus allein lässt sich ein Overleaf-Abgleich nicht unabhängig ausschließen.
+
+## Nicht geprüft
+
+- Code- und Datenkorrektheit, Identifikation, synthetische Sollwert-, Stichproben- und Kovarianztests sowie unabhängige Reproduktion der Schätzungen: außerhalb dieser Consistency-Rolle. Es wurden keine Analyseskripte ausgeführt.
+- Vollständige Prüfung sämtlicher unveränderter Proposal-Zahlen, Tabellen, Abbildungen, Quellen- und Querverweise sowie aller historischen Aussagen des KI-Anhangs.
+- Eine erneute Übersetzung des Dokuments oder visuelle Prüfung des PDFs: nur lesende Befehle waren erlaubt.
+- Die Prozessunabhängigkeit dieser Sitzung ersetzt keine Modellunabhängigkeit: Worker und dieser Review können derselben Codex-Modellfamilie angehören; korrelierte Fehler bleiben möglich. Bei der methodisch anspruchsvollen Schätzung bleibt ein externes menschliches oder anderes Modell-Audit eine Option für den PI.

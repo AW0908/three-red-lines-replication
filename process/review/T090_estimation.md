@@ -5,7 +5,7 @@
 
 Ich habe keinen Rechen- oder Spezifikationsfehler gefunden. Die folgenden Punkte betreffen Interpretation und Offenlegung. Sie sollten beim Einsatz im Paper beachtet werden. Schwerster Punkt zuerst.
 
-[number withheld]. **Indikator [number withheld] misst nur den ausgewiesenen Zinsaufwand. Die Richtung des Vergleichs ist deshalb nicht belastbar.** `FE_INTEREST_EXPENSE` enthält keine kapitalisierten Zinsen (`32_red_flags.R:69–93`, `t090_interest_source_check.csv`). Beispiel Vanke [number withheld]H2: [number withheld] Mrd. Zinsaufwand bei durchschnittlich [number withheld] Mrd. verzinslicher Schuld ergeben [number withheld] % p. a.
+[number withheld]. **Indikator [number withheld] misst nur den ausgewiesenen Zinsaufwand. Die Richtung des Vergleichs ist deshalb nicht belastbar.** `[field withheld]` enthält keine kapitalisierten Zinsen (`32_red_flags.R:69–93`, `t090_interest_source_check.csv`). Beispiel Vanke [number withheld]H2: [number withheld] Mrd. Zinsaufwand bei durchschnittlich [number withheld] Mrd. verzinslicher Schuld ergeben [number withheld] % p. a.
    - Die Gruppe MI_dependent besteht überwiegend aus großen Entwicklern. Sie liegt systematisch niedriger: Post-Median [number withheld] % gegenüber [number withheld] %, Differenz [number withheld] [[number withheld]; [number withheld]]. Ihr Flag-Anteil ist pre und post [number withheld].
    - Das ist eher ein Artefakt der Kapitalisierungspraxis als ein Befund. Die Karte erlaubt die Variante („where reported“), und der Worker legt die Einschränkung offen (`t090_methods.md`, `t090_feasibility.md`).
    - Der Kontrast sollte im Paper nicht als „niedrigere Finanzierungskosten“ gelesen werden. Ob die Variante verwendet wird, entscheidet der PI.

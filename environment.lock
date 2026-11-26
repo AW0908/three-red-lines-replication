@@ -31,7 +31,10 @@ trust         0.1.9
 digest        0.6.39
 jsonlite      2.0.0
 systemfonts   1.3.2
-# HonestDiD / CVXR: pending T078; isolated library, outside this accepted build.
+# HonestDiD / CVXR: T078 uses an isolated library outside the historical default build.
 # No package installation or download is performed by T082.
 
 # CRAN mirror used for installation: https://mirrors.ustc.edu.cn/CRAN/
+
+# T078 isolated sensitivity analysis (not part of historical default build).
+HonestDiD     0.2.8

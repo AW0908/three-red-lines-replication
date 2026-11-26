@@ -2,7 +2,7 @@
 
 RL1 denotes the first of China's Three Red Lines, the liability-to-assets cap adjusted for advance receipts. I investigate whether developers targeted the RL1 threshold and which balance-sheet adjustments and capital terms underlie their reported compliance. The answer matters because ratio-based rules work only if reported ratios track risk. I link a test of threshold targeting to accounting counterfactuals and contract evidence.
 
-Archive documentation updated November 17, 2026. Summary wording and research payload follow accepted task card T076, with build interfaces from task card T082. The results map follows the proposal snapshot indexed on November 16, 2026; task card T081 text revisions had not been reviewed or accepted at that date.
+The results map is being updated to the T087 proposal, with build interfaces from T082 and later accepted aggregate analyses. The website and process documentation are being updated separately; consult the task report for completion status.
 
 Wind is a licensed financial-data terminal. Task cards record project work; the principal investigator (PI) approves it. See the [research-process guide](process/README.md).
 
@@ -131,7 +131,7 @@ The accepted runners build figures after the doubly robust difference-in-differe
 
 Hong Kong (HK) public raw inputs have manifest checks; full HK estimation also needs the licensed developer panel and upstream results. The controls include only firms still listed when the roster was collected and with complete reports. The frequency of missing advance-receipt and contract-liability items differs between controls and developers. Same-market contrasts do not remove developer-specific shocks; support and imputation limits remain in [the limitations record](process/state/LIMITATIONS.md).
 
-**Additional accepted analyses, not yet in the proposal:** T077 is separately accepted by PI override, uses window-probability/triple contrasts rather than the proposal excess-mass estimand, is outcome-informed (see the [integration memo](process/state/integration_memo_2026-11-14.md)), and has pretrend and sparse-support limits. HonestDiD sensitivity analysis was not run; runner integration needs a separate decision. Firm-level panels/membership and potentially licensed inventories remain withheld. Later research code/results are excluded; their process records are historical, not endorsements.
+T077 uses outcome-informed window-probability contrasts rather than the proposal excess-mass estimand, with pretrend and sparse-support limits. The accepted T078 sensitivity results are included; reproduction requires withheld inputs. Firm-level panels, membership and draws remain withheld.
 
 ## Data, licenses and research process
 
@@ -144,3 +144,39 @@ This named archive is not automatically anonymous. Mirror word replacement does 
 ## Cite
 
 Anton Wilhelmi (2026), *Meeting the Red Lines: Threshold Targeting and Minority Equity among Chinese Property Developers*, https://github.com/AW0908/three-red-lines-replication. Cite the archive release/commit and access date; no DOI is assigned. Release tags identify accepted archive states.
+
+## Version
+
+This release corresponds to the first-draft proposal submitted on 2 December 2026 (tag `v1.1-proposal-submission`, set by the author).
+
+The version statement describes the intended submission; the author sets the tag.
+
+## T098 replication extensions
+
+The archive adds T077–T079, T083 and T088 aggregate outputs and code inspection copies. The separately accepted T090 and T095 aggregate analyses are not in the proposal. Their interpretation follows their task records, including the T090 exclusion of the interest-expense indicator and T095 selection and provenance limits. All require withheld inputs; code 28 and 30 is redacted and stops. The window regression keeps its original name and the downloader uses 29b; see the [script index](code/README.md). HonestDiD 0.2.8 is required for the T078 sensitivity calculation. The default build does not run these extensions; the required order is documented in run_all.sh.
+
+## T087 numbered results
+
+The figures and tables below use the PDF numbering. Inline displays are assembled in the proposal; linked files are supporting aggregates and do not alone reproduce each complete display. See the [full results map](docs/RESULTS_MAP.csv) for additional sources and limits.
+
+| PDF object | Label | Supporting script | Supporting output |
+|---|---|---|---|
+| Figure 1 | fig:toc_nef | [24_figures.R](code/24_figures.R) | [f_toc_nef.pdf](outputs/figures/f_toc_nef.pdf) |
+| Table 1 | tab:summary | [03_figures.R](code/03_figures.R) | [t005_summary_stats.csv](outputs/tables/t005_summary_stats.csv) |
+| Table 2 | tab:t085_window | [29_window_regression.R](code/29_window_regression.R) | [t083_regressions.csv](outputs/tables/t083_regressions.csv) |
+| Table 3 | tab:robustness | [21_diff_bunching.R](code/21_diff_bunching.R) | [t061_diff_bunching.csv](outputs/tables/t061_diff_bunching.csv) |
+| Figure 2 | fig:bunching_frozen | [24_figures.R](code/24_figures.R) | [f_frozen_mi.pdf](outputs/figures/f_frozen_mi.pdf) |
+| Table 4 | tab:frozen | [11_mechanism.R](code/11_mechanism.R) | [t029_compliance.csv](outputs/tables/t029_compliance.csv) |
+| Table 5 | tab:substance | [t098_table5_aggregate.py](release/release_tools/t098_table5_aggregate.py) | [t098_table5_aggregates.csv](outputs/tables/t098_table5_aggregates.csv) |
+| Table 6 | tab:threats | [20_referee4.R](code/20_referee4.R) | [t058_notch.csv](outputs/tables/t058_notch.csv) |
+| Table B48 | tab:identification | [03_figures.R](code/03_figures.R) | [t029_compliance.csv](outputs/tables/t029_compliance.csv) |
+| Figure B27 | fig:t085_event_A | [29_window_regression.R](code/29_window_regression.R) | [t083_event_A.pdf](outputs/figures/t083_event_A.pdf) |
+| Figure B28 | fig:t085_event_HK | [29_window_regression.R](code/29_window_regression.R) | [t083_event_HK.pdf](outputs/figures/t083_event_HK.pdf) |
+
+The Table 5 coding and attribution inputs are withheld as mixed firm-level or provenance-unclear files; see [withheld files](docs/WITHHELD.md). The [T078 sensitivity](outputs/tables/t078_sensitivity.csv), [T079 coverage](outputs/tables/t079_coverage.csv), and [T088 inflow results](outputs/tables/t088_primary_table.md) are linked in the full map.
+
+## Additional accepted analyses, not in the proposal
+
+[T090 contrasts](outputs/tables/t090_contrasts.csv) and [T095 rates](outputs/tables/t095_rates_v2.csv) and [contrasts](outputs/tables/t095_contrasts_v2.csv) are aggregate outputs, subject to the limits in their task records.
+
+The historical T077 `t077_trend_sensitivity.csv` marked NOT RUN is **superseded by T078** ([t078_sensitivity.csv](outputs/tables/t078_sensitivity.csv)); historical execution messages describe the earlier run. T083 supplies the proposal window regression.

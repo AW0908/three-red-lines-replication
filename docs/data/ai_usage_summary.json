@@ -1,8 +1,8 @@
 {
-  "cutoff": "2026-11-19T12:35:54+08:00",
-  "runs_total": 600,
-  "runs_with_tokens": 136,
-  "tokens_known": 15681600,
+  "cutoff": "2026-11-24T19:18:49+08:00",
+  "runs_total": 672,
+  "runs_with_tokens": 151,
+  "tokens_known": 16344534,
   "by_role": {
     "reviewer": {
       "runs_total": 29,
@@ -10,29 +10,29 @@
       "tokens_known": 554814
     },
     "reviewer:consistency": {
-      "runs_total": 133,
-      "runs_with_tokens": 34,
-      "tokens_known": 3970879
+      "runs_total": 149,
+      "runs_with_tokens": 40,
+      "tokens_known": 4164803
     },
     "reviewer:data": {
-      "runs_total": 94,
-      "runs_with_tokens": 17,
-      "tokens_known": 2026675
+      "runs_total": 99,
+      "runs_with_tokens": 20,
+      "tokens_known": 2099223
     },
     "reviewer:estimation": {
-      "runs_total": 70,
+      "runs_total": 74,
       "runs_with_tokens": 4,
       "tokens_known": 450263
     },
     "reviewer:language": {
-      "runs_total": 59,
+      "runs_total": 70,
       "runs_with_tokens": 9,
       "tokens_known": 1010617
     },
     "worker": {
-      "runs_total": 215,
-      "runs_with_tokens": 65,
-      "tokens_known": 7668352
+      "runs_total": 251,
+      "runs_with_tokens": 71,
+      "tokens_known": 8064814
     }
   },
   "by_provider": {
@@ -42,42 +42,41 @@
       "tokens_known": 0
     },
     "claude": {
-      "runs_total": 260,
+      "runs_total": 275,
       "runs_with_tokens": 0,
       "tokens_known": 0
     },
     "codex": {
-      "runs_total": 332,
-      "runs_with_tokens": 136,
-      "tokens_known": 15681600
+      "runs_total": 389,
+      "runs_with_tokens": 151,
+      "tokens_known": 16344534
     }
   },
   "claude_models": {
     "haiku": 1,
-    "model not logged": 26,
+    "model not logged": 41,
     "opus": 117,
     "sonnet": 116
   },
-  "cards_total": 95,
+  "cards_total": 97,
   "cards_by_status": {
-    "DELIVERED": 82,
+    "DELIVERED": 89,
     "?": 3,
-    "APPROVED": 3,
-    "PLAN": 6,
-    "REWORK": 1
+    "PLAN": 4,
+    "EXECUTED": 1
   },
   "review_verdicts": {
     "PASS": 35,
-    "REWORK": 93,
-    "ESCALATE": 37
+    "REWORK": 104,
+    "ESCALATE": 42
   },
   "pi_decisions": {
-    "approve": 160,
+    "approve": 181,
     "accept": 33,
-    "override": 52,
-    "return": 71
+    "override": 60,
+    "return": 88
   },
-  "run_lines": 655,
+  "run_lines": 727,
   "start_notes": 55,
   "paired_notes": 45,
   "unpaired_notes": [
@@ -2292,27 +2291,27 @@
       "task": "T079",
       "role": "worker",
       "timestamp": "2026-11-15 21:09",
-      "token_value": 155438,
-      "source_log": "tasks/T079_worker.log",
-      "source_sha256": "c0ef991b3c498cfd8df4e978ef6442e75cc1a4c15714ec5be85efe747d47e402"
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
     },
     {
       "line_number": 539,
       "task": "T079",
       "role": "reviewer:data",
       "timestamp": "2026-11-16 14:20",
-      "token_value": 149863,
-      "source_log": "review/T079_data.log",
-      "source_sha256": "f2b7ea7fd0d8c938a094bf27cc56de5c19426c7422185eb348c1afac20fe4b85"
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
     },
     {
       "line_number": 540,
       "task": "T079",
       "role": "reviewer:consistency",
       "timestamp": "2026-11-16 14:24",
-      "token_value": 98920,
-      "source_log": "review/T079_consistency.log",
-      "source_sha256": "f8f94a19c42695bc79b329efde6860f98e94e8abaa81e29c7f54c890bb0bb25b"
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
     },
     {
       "line_number": 541,
@@ -3138,18 +3137,531 @@
       "task": "T096",
       "role": "reviewer:data",
       "timestamp": "2026-11-19 12:28",
-      "token_value": 30980,
-      "source_log": "review/T096_data.log",
-      "source_sha256": "437501f83ff6875b2a15a4e6a172d91b8222e860f65a31209ac2bb8b8dd3a23f"
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
     },
     {
       "line_number": 654,
       "task": "T096",
       "role": "reviewer:consistency",
       "timestamp": "2026-11-19 12:29",
-      "token_value": 42628,
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 656,
+      "task": "T096",
+      "role": "worker",
+      "timestamp": "2026-11-19 12:37",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 657,
+      "task": "T096",
+      "role": "reviewer:data",
+      "timestamp": "2026-11-19 13:58",
+      "token_value": 76306,
+      "source_log": "review/T096_data.log",
+      "source_sha256": "edded36705a07a3cdd45712795dc5b46d37d68bbfdb93605d6fef1558ef4975c"
+    },
+    {
+      "line_number": 658,
+      "task": "T096",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-19 14:00",
+      "token_value": 53661,
       "source_log": "review/T096_consistency.log",
-      "source_sha256": "5b1761bbbd9ad891eb03ece2bb81c71074e4f6d55303944de7282fa2545c7d01"
+      "source_sha256": "71ca9d4b6cdeba3e96217461700882a4c565640ae0b2a19df079c7eeb52ea413"
+    },
+    {
+      "line_number": 660,
+      "task": "T097",
+      "role": "worker",
+      "timestamp": "2026-11-19 14:48",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 661,
+      "task": "T097",
+      "role": "worker",
+      "timestamp": "2026-11-19 14:50",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 662,
+      "task": "T097",
+      "role": "worker",
+      "timestamp": "2026-11-19 15:27",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 663,
+      "task": "T097",
+      "role": "worker",
+      "timestamp": "2026-11-19 15:32",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 664,
+      "task": "T097",
+      "role": "worker",
+      "timestamp": "2026-11-19 15:34",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 665,
+      "task": "T097",
+      "role": "worker",
+      "timestamp": "2026-11-19 15:44",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 666,
+      "task": "T097",
+      "role": "worker",
+      "timestamp": "2026-11-19 15:54",
+      "token_value": 65524,
+      "source_log": "tasks/T097_worker.log",
+      "source_sha256": "7f5063bb7a5029ac3aaa37cd9744dd5b1a187826c9e0ba3aaffa2d9b3b172a21"
+    },
+    {
+      "line_number": 667,
+      "task": "T097",
+      "role": "reviewer:data",
+      "timestamp": "2026-11-19 15:57",
+      "token_value": 34409,
+      "source_log": "review/T097_data.log",
+      "source_sha256": "cea6731f603cc0148243aeac5f288701175824ea473e0c22ee94b3456c4c132e"
+    },
+    {
+      "line_number": 668,
+      "task": "T097",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-19 15:58",
+      "token_value": 29787,
+      "source_log": "review/T097_consistency.log",
+      "source_sha256": "7f6a46d91da3d5b6eb79fdd47277649890b7bfb15e9abf95459bd4e4d774908d"
+    },
+    {
+      "line_number": 670,
+      "task": "T078",
+      "role": "worker",
+      "timestamp": "2026-11-19 16:11",
+      "token_value": 77945,
+      "source_log": "tasks/T078_worker.log",
+      "source_sha256": "d8050f7dbac000699b5fe2e8c030d80f4abaca67a42e19990881160aacabbd05"
+    },
+    {
+      "line_number": 671,
+      "task": "T078",
+      "role": "reviewer:data",
+      "timestamp": "2026-11-19 16:13",
+      "token_value": 61624,
+      "source_log": "review/T078_data.log",
+      "source_sha256": "780fc03a157f10374ab4683431ec379216cff8f021f4b5d5a9d060cc0ee54d81"
+    },
+    {
+      "line_number": 673,
+      "task": "T078",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-19 16:18",
+      "token_value": 34929,
+      "source_log": "review/T078_consistency.log",
+      "source_sha256": "ad6cd08b697cc703b9b6868ace5534f00656b5bf4b82a9242e822786bd9906ab"
+    },
+    {
+      "line_number": 674,
+      "task": "T085",
+      "role": "worker",
+      "timestamp": "2026-11-19 16:28",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 675,
+      "task": "T085",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-19 16:30",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 678,
+      "task": "T085",
+      "role": "worker",
+      "timestamp": "2026-11-20 14:27",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 679,
+      "task": "T085",
+      "role": "worker",
+      "timestamp": "2026-11-20 14:35",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 680,
+      "task": "T085",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-20 14:39",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 681,
+      "task": "T085",
+      "role": "worker",
+      "timestamp": "2026-11-20 14:47",
+      "token_value": 43583,
+      "source_log": "tasks/T085_worker.log",
+      "source_sha256": "51ad4b588464bbfb49eb76db40649bd44d9cdeac76d38219908c9a29953daf8e"
+    },
+    {
+      "line_number": 682,
+      "task": "T085",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-20 14:53",
+      "token_value": 50182,
+      "source_log": "review/T085_consistency.log",
+      "source_sha256": "1a1713abc11ff3e5a52d65dc93bd8bc5d161cb46dcc86497aaa09daef4b4438e"
+    },
+    {
+      "line_number": 685,
+      "task": "T079",
+      "role": "worker",
+      "timestamp": "2026-11-20 15:05",
+      "token_value": 67105,
+      "source_log": "tasks/T079_worker.log",
+      "source_sha256": "9dc316c6100dc2060413fbcb4183b450af249b21676f01a3b3533c7827539b90"
+    },
+    {
+      "line_number": 686,
+      "task": "T079",
+      "role": "reviewer:data",
+      "timestamp": "2026-11-20 15:07",
+      "token_value": 37271,
+      "source_log": "review/T079_data.log",
+      "source_sha256": "af8bf92915587383937f14d0fb5cfff0962246074c7d2c15e2906dbc98fc692f"
+    },
+    {
+      "line_number": 687,
+      "task": "T079",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-20 15:09",
+      "token_value": 39049,
+      "source_log": "review/T079_consistency.log",
+      "source_sha256": "23883d37f3ce2b0856b3b1cd90a7c9413fdafd4fb62b42e887b9d2239de9839a"
+    },
+    {
+      "line_number": 689,
+      "task": "T080",
+      "role": "worker",
+      "timestamp": "2026-11-24 15:14",
+      "token_value": 164628,
+      "source_log": "tasks/T080_worker.log",
+      "source_sha256": "e03027c6dc3cc8743d9ff98f7bdeff7bdb0544b12ab243d5ab89bcd7de3cd6ee"
+    },
+    {
+      "line_number": 690,
+      "task": "T080",
+      "role": "reviewer:data",
+      "timestamp": "2026-11-24 15:16",
+      "token_value": 43781,
+      "source_log": "review/T080_data.log",
+      "source_sha256": "771b73becd16687208df9e5ce51c98ecc27d23938349b15c6171c8cffa9530c7"
+    },
+    {
+      "line_number": 691,
+      "task": "T080",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-24 15:17",
+      "token_value": 33431,
+      "source_log": "review/T080_consistency.log",
+      "source_sha256": "8bda93d321669cd138eadaba9732405ea037ac96a7aeeb92d66f3f034c808545"
+    },
+    {
+      "line_number": 692,
+      "task": "T086",
+      "role": "worker",
+      "timestamp": "2026-11-24 15:22",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 693,
+      "task": "T086",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-24 15:24",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 694,
+      "task": "T086",
+      "role": "worker",
+      "timestamp": "2026-11-24 16:21",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 695,
+      "task": "T086",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-24 16:23",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 697,
+      "task": "T086",
+      "role": "worker",
+      "timestamp": "2026-11-24 16:28",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 698,
+      "task": "T086",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-24 16:31",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 700,
+      "task": "T086",
+      "role": "worker",
+      "timestamp": "2026-11-24 16:37",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 701,
+      "task": "T086",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-24 16:40",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 703,
+      "task": "T086",
+      "role": "worker",
+      "timestamp": "2026-11-24 16:46",
+      "token_value": 53526,
+      "source_log": "tasks/T086_worker.log",
+      "source_sha256": "0ebcb301ef7c1f16f84b3baa06bd34fdde617ab9d87e03fb53d48221c57ad877"
+    },
+    {
+      "line_number": 704,
+      "task": "T086",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-24 16:49",
+      "token_value": 47293,
+      "source_log": "review/T086_consistency.log",
+      "source_sha256": "ec1accf21a01a130fb00f9756516e3d9dfdd1f2f370fdf05cfb7084fcd6e93a1"
+    },
+    {
+      "line_number": 706,
+      "task": "T087",
+      "role": "worker",
+      "timestamp": "2026-11-24 17:08",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 707,
+      "task": "T087",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-24 17:10",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 709,
+      "task": "T087",
+      "role": "worker",
+      "timestamp": "2026-11-24 17:17",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 710,
+      "task": "T087",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-24 17:22",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 712,
+      "task": "T087",
+      "role": "worker",
+      "timestamp": "2026-11-24 17:28",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 713,
+      "task": "T087",
+      "role": "worker",
+      "timestamp": "2026-11-24 17:35",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 714,
+      "task": "T087",
+      "role": "worker",
+      "timestamp": "2026-11-24 17:37",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 715,
+      "task": "T087",
+      "role": "worker",
+      "timestamp": "2026-11-24 17:40",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 716,
+      "task": "T087",
+      "role": "worker",
+      "timestamp": "2026-11-24 18:42",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 717,
+      "task": "T087",
+      "role": "worker",
+      "timestamp": "2026-11-24 18:43",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 718,
+      "task": "T087",
+      "role": "worker",
+      "timestamp": "2026-11-24 18:45",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 719,
+      "task": "T087",
+      "role": "worker",
+      "timestamp": "2026-11-24 18:49",
+      "token_value": 79589,
+      "source_log": "tasks/T087_worker.log",
+      "source_sha256": "33dd47f1aec83c602471ec869925b6b90b0a26e37e37d6ce8c6c50a4605b8f5e"
+    },
+    {
+      "line_number": 720,
+      "task": "T087",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-24 18:50",
+      "token_value": 47140,
+      "source_log": "review/T087_consistency.log",
+      "source_sha256": "09f4a7cf248b0351c515507975aa2f97b2c3f4938cc1c3a18f031a19301b84d5"
+    },
+    {
+      "line_number": 722,
+      "task": "T098",
+      "role": "worker",
+      "timestamp": "2026-11-24 18:59",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 723,
+      "task": "T098",
+      "role": "worker",
+      "timestamp": "2026-11-24 19:03",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 724,
+      "task": "T098",
+      "role": "worker",
+      "timestamp": "2026-11-24 19:07",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 725,
+      "task": "T098",
+      "role": "worker",
+      "timestamp": "2026-11-24 19:08",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 726,
+      "task": "T098",
+      "role": "worker",
+      "timestamp": "2026-11-24 19:14",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 727,
+      "task": "T098",
+      "role": "worker",
+      "timestamp": "2026-11-24 19:17",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
     }
   ],
   "card_status_snapshot": [
@@ -3530,18 +4042,18 @@
     },
     {
       "task": "T078",
-      "status": "APPROVED",
-      "front_sha256": "c398e60263b5f225304f0293abf03ad125d828ce7b53be391c8840b7d256b92c"
+      "status": "DELIVERED",
+      "front_sha256": "8fc7c7857b71fbd6a30de2140a1f7b420902fb599ae7c4272d350df42c3cddd9"
     },
     {
       "task": "T079",
-      "status": "APPROVED",
-      "front_sha256": "baa0a1b71b52f82d4a066ceb61a3fae5ab9af0f5de4defbaa84dc51c1ae81acd"
+      "status": "DELIVERED",
+      "front_sha256": "1fdae544386c19e1e995dd585c22cbf0c56bf2d0490184e4a2f9c144b390a74d"
     },
     {
       "task": "T080",
-      "status": "APPROVED",
-      "front_sha256": "047135e575652ed2812adeb68344bc0f1e60a2763f94c4b61c945b82c98b2112"
+      "status": "DELIVERED",
+      "front_sha256": "c5350065b3ee597f89952fe93240ee4a4826e0e2d5a6c56f656cec9d18f66401"
     },
     {
       "task": "T081",
@@ -3565,8 +4077,8 @@
     },
     {
       "task": "T085",
-      "status": "PLAN",
-      "front_sha256": "60cd36920b696e49c587d26adfea9e528354a35fc5d507cfdf82fb541371f957"
+      "status": "DELIVERED",
+      "front_sha256": "c546fef60f3ac1afcb2bdd7a7bcf176dcfe3452adafe573aa16c97ab3708199e"
     },
     {
       "task": "T086",
@@ -3575,8 +4087,8 @@
     },
     {
       "task": "T087",
-      "status": "PLAN",
-      "front_sha256": "cee20dbeadbd05d9dc5b1099f4c17ba157d9c9e993cf74e9e1e80fb8b0f573f5"
+      "status": "DELIVERED",
+      "front_sha256": "7014ddff1f996f4b700b070e3100fb7a24a73d57d68e4bc0aefea5ddc7a46f65"
     },
     {
       "task": "T088",
@@ -3620,13 +4132,23 @@
     },
     {
       "task": "T096",
-      "status": "REWORK",
-      "front_sha256": "8a6b399a6481bf4d90f4a98c76c4a37b3508827e2eb03943f9546de7b498932b"
+      "status": "DELIVERED",
+      "front_sha256": "01ae8cb55b64b76325d67b1d5d3ae3653a9163bcbed6924a32dd3459f484d7b7"
     },
     {
       "task": "T097",
+      "status": "DELIVERED",
+      "front_sha256": "5d7967b2786fb01cb9a1e4b7053a229b0556955e4f210ed81f93e7555afb90e8"
+    },
+    {
+      "task": "T098",
+      "status": "EXECUTED",
+      "front_sha256": "c699df6281b5545ed47c17dc81883becc5144edad8607f214a6831d2ad91cd6d"
+    },
+    {
+      "task": "T099",
       "status": "PLAN",
-      "front_sha256": "6e7f3b3b529dd30237f21fda32dcef6a6513852de8d48b71c358e3f8c41a037e"
+      "front_sha256": "f3b593a91756544bff96225b45662913802dbc2908b1c6e7e23ec52120803d1e"
     }
   ],
   "unreadable_status_cards": [

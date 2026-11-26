@@ -1,64 +1,100 @@
-# T081 — Worker-Bericht (2026-11-13)
+## Ergebnis
 
-## [number withheld]. Ergebnis
+Die letzten REWORK-Punkte sind umgesetzt: HK-Robustheit präzisiert, sprachliche Bezüge korrigiert und beide Inferenzhinweise ergänzt. Der Abstract umfasst **[number withheld] Wörter**, bei getrennter Zählung der Bindestrich-Komposita **[number withheld] Wörter**. Der Haupttext endet auf **Seite [number withheld]**; Schätzergebnisse und normierte DR-DiD-Gleichung bleiben unverändert.
 
-Die freigegebene Überarbeitung ist in sechs LaTeX-Dateien umgesetzt. Forschungsfrage, Stichprobe und Schätzergebnisse bleiben erhalten. Der Text unterscheidet jetzt bereits im Abstract und in der Einleitung zwischen deskriptiver Konzentration, mechanischer MI-Abhängigkeit und beobachteten Vertragsbedingungen. Eine kausale Antwort auf die Policy-Frage wird ausdrücklich nicht behauptet.
+## Dateien
 
-Die neue Identifikationsübersicht nennt Schätzgröße/Population, Vergleich, Annahmen/Diagnostik und zulässige Aussage. Der DR-DiD-Absatz erklärt, dass Double Robustness keine Verletzung paralleler Trends behebt. Dichteüberschuss in fitted-bin units ist von Fensterwahrscheinlichkeit und ATT-Ziel getrennt; gepoolte Marktvergleiche heben die jeweiligen Identifikationsprobleme nicht auf. Der fehlgeschlagene gemeinsame Notch-Test steht vor Robustheitsinterpretationen. Es gibt kein neues Modell zur nachträglichen Erklärung des bekannten Musters.
+- `proposal/main.tex` – ausschließlich Abstracttext.
+- `proposal/sections/01_introduction.tex` – Vergleich, threshold crossings und bedingte Attribution.
+- `proposal/sections/03_framework.tex` – Grammatik, Validierungslücken und H1-Abgrenzung.
+- `proposal/sections/04_empirical_model.tex` – IPW-Einführung, Inferenz, Identifikationstabelle und Methodensätze.
+- `proposal/sections/06_preliminary_analysis.tex` – HK-Kontrollgruppe, Δb, T088-Definitionen und Prozentpunkte.
+- `proposal/sections/07_conclusion.tex` – Politikidee und Zahlungs-/Vertragsnachweis.
+- `tasks/T081_claim_map.md` – aktuelle Reviewpunkte und Abschluss.
+- `tasks/T081_report.md` – dieser Bericht.
 
-Negative DR-DiD-Schätzungen, gescheiterter Dosis-Vortrendtest, schwache RD und fehlende MI-Beschleunigung sind erhalten. Die MI-Verschiebungsinterpretation wurde präzisiert: Ein größeres D muss keine größere MI-Abhängigkeit bedeuten; Nähe zur Schwelle beeinflusst die Statistik ebenfalls. Unklassifizierte Verträge sind keine nachgewiesenen versteckten Schulden. Die RL1-Kurzdefinition bereinigt nun explizit Zähler und Nenner um Vorauszahlungen.
+Neue Prüfunterlagen unter `tasks/T0[number withheld]_validation/round3_2[number withheld]/`; folgende Pfade sind relativ dazu:
 
-## [number withheld]. Dateien
+- `before/proposal/main.tex`, `before/proposal/sections/01_introduction.tex`, `before/proposal/sections/03_framework.tex`, `before/proposal/sections/04_empirical_model.tex`, `before/proposal/sections/06_preliminary_analysis.tex`, `before/proposal/sections/07_conclusion.tex` – Ausgangskopien.
+- `before.sha256`, `after.sha256`, `proposal_before.json`, `inputs_before.json` – Prüfsummen.
+- `active_cards.json`, `process_check.md`, `claim_map_before.md` – Status-/Konkurrenzbefunde und Sicherung.
+- `edit.py`, `tighten.py`, `layout_fix.py`, `layout_trim.py`, `layout_trim2.py`, `layout_trim3.py`, `layout_trim4.py`, `layout_trim5.py`, `layout_trim6.py`, `layout_trim7.py`, `layout_trim8.py`, `final_polish.py` – Bearbeitungsschritte.
+- `assessment.md`, `revision.diff` – Reviewpunkt-Zuordnung und Diff.
+- `verify.py`, `verification.log`, `numeric_checks.csv`, `number_inventory.csv`, `validation.json` – Worker-Prüfungen und Zahleninventar.
+- `abstract_counts.json`, `word_counts.csv`, `counting_conventions.md` – Wortzählungen und Konventionen.
+- `build.log`, `latex.log` – Übersetzungsprotokolle.
+- `render.py`, `contact_1.png`, `contact_2.png`, `contact_3.png`, `detail_page_10.png`, `detail_page_14.png`, `detail_page_17.png`, `visual_checks.csv` – Darstellung und Sichtprüfung.
+- `Proposal_T081_round3.pdf` – kompilierte Lesefassung, [number withheld] Gesamtseiten einschließlich Referenzen und Anhang.
+- `AI_USAGE_LOG_proposal.md` – vorgeschlagener KI-Nutzungseintrag.
+- `skill_runtime_note.md` – fehlendes PDF-Skill-Markerskript dokumentiert.
+- `file_manifest.csv` – vollständige Einzeldateiliste mit Größen und SHA-[number withheld]; alle [number withheld] enthaltenen Prüfsummen bestätigt.
 
-Geändert:
-- `proposal/main.tex` — ausschließlich Abstracttext und dazugehörige Quellenkommentare; [number withheld] Wörter nach dokumentierter Näherungszählung.
-- `proposal/sections/01_introduction.tex` — Frage/Beitrag, RL1-Definition und begrenzte Ergebnisinterpretation, gekürzt.
-- `proposal/sections/03_framework.tex` — Konzentrationshypothese versus stärkere gemeinsame Notch-Vorhersage; Scheitern des Modells ausdrücklich.
-- `proposal/sections/04_empirical_model.tex` — neue kompakte Identifikationsübersicht inline; bestehender Tabelleninput entfernt, seine Datei unverändert. Estimator, Annahmen und Abgrenzung geschärft; bestehende lange Inline-DR-DiD-Formel aus Platzgründen entfernt, Score-/Outcome-Fit und Ziel/Annahmen erhalten. Keine neue Gleichung oder Schätzung. N und E werden ausdrücklich benannt.
-- `proposal/sections/06_preliminary_analysis.tex` — Notch-Gegenbefund nach vorne; unterschiedliche Schätzgrößen, MI-Interpretation, Auditgrenzen und Vergleich der unterschiedlich skalierten Datumsreihen klargestellt.
-- `proposal/sections/07_conclusion.tex` — offene Policy-Frage und Registry-Grenzen; Quotenregistrierung ersetzt weder Zahlungsbeleg noch Vertragsbedingungen.
+Historische Prüfunterlagen und Reviews blieben erhalten.
 
-Prüfunterlagen: `tasks/T081_claim_map.md`; `tasks/T0[number withheld]_validation/revision.diff`, `proposal_baseline.json`, `validation.json`, `word_counts.json`, `number_inventory.csv`, `key_number_checks.json`, Build-/LaTeX-Logs, Ausgangs-/Buildkopien und Seitenbilder. Lesefassung: `tasks/T081_validation/Proposal_T081.pdf` ([number withheld] Gesamtseiten einschließlich Referenzen/Online Appendix; Haupttext1[number withheld] Seiten).
+## Ausführung
 
-## [number withheld]. Ausführung
-
-Freigabe T081 APPROVED und PI-Logeintrag vom1[number withheld]:[number withheld] bestätigt. Das Statusskript scheiterte an der Sandbox für /dev/fd/[number withheld]; stattdessen wurden alle Kartenfrontmatter gelesen. T077–T080 offen mit anderen Schreibbereichen; vor der Textänderung waren alle1[number withheld] Proposal-Prüfsummen noch identisch mit dem Freeze. Eine zunächst falsch aus dem Projektstamm aufgerufene Baseline-Kompilierung fand main.tex nicht und änderte keine Projektquelle. Danach erfolgreich aus einer isolierten Proposal-Kopie gebaut:
+Mit dem vorhandenen lokalen XeLaTeX-Workflow:
 
 [fenced excerpt withheld in public process copy]
 [fenced excerpt withheld in public process copy]
 
-`python3 tasks/T081_validation/validate.py` prüft Scope, zentrale Zahlen, Abstractlänge, Haupttext-Endlabel, Referenzfehler und Überläufe; es schreibt nur T081-Prüfunterlagen. In der Entwicklungsphase wurden nach notwendigen Kürzungen erneut Builds ausgeführt; der letzte Build entspricht der gelieferten Quelle. Keine erneute ökonometrische Schätzung, kein Git-/Overleaf-Abgleich, keine Änderungen an Daten, Analysecode, Bibliografie, State oder älteren Reviews.
+Letzte Ausgabe:
 
-## [number withheld]. Abnahmekriterien
+[fenced excerpt withheld in public process copy]
+[fenced excerpt withheld in public process copy]
 
-Worker-Prüfungen bestanden, kein unabhängiges PASS:
+Abschlussprüfung und Rendering aus dem Projektordner:
 
-- Haupttext endet wie zuvor auf Seite1[number withheld]; Abstract9[number withheld] Wörter nach regexbasierter Zählung. Format unverändert. Framework6[number withheld] Wörter (Budget6[number withheld][number withheld]%); Strategie8[number withheld] ohne Inline-Tabelle (Budget7[number withheld][number withheld]%). Zählkonvention und Vorher/Nachher-Dateien dokumentiert; die bisher extern eingebundene Tabelle war in der alten Strategiedatei nicht mitgezählt.
-- Keine Overfull-Boxen oder undefinierten Referenzen/Zitate. Bereits vorher vorhandene SongtiSC-Kursiv-Ersatzschriftwarnung im unveränderten Appendix bleibt.
-- Physische Seiten1–[number withheld] gerendert und auf drei Kontaktbögen visuell auf Platzierung/Clipping kontrolliert; Identifikationstabelle, Strategie und Schluss zusätzlich als Einzelbilder geprüft (physisch9,[number withheld]). Tabellen/Abbildungen lesbar, keine Überlagerung oder abgeschnittenen Ränder. Die unveränderten Appendix-Seiten wurden nicht erneut vollständig visuell geprüft.
-- Genau die sechs freigegebenen Quelldateien geändert;[number withheld] übrige Proposal-Dateien per SHA-[number withheld] unverändert, keine hinzugefügten Proposal-Dateien. Außerhalb des Proposal-Schreibbereichs nur T081-Unterlagen (und temporäre Builddateien).
-[number withheld] zentrale Zahlenüberträge direkt gegen akzeptierte Output-CSV geprüft. Vollständiges Inventar von5[number withheld] zahlenhaltigen Blöcken in den sechs Dateien mit Quellenkommentaren liegt in number_inventory.csv. Keine neuen empirischen Zahlen; bestehende Fall- und Anhangstabellen nicht neu geschätzt oder unabhängig nachgeprüft.
+[fenced excerpt withheld in public process copy]
+[fenced excerpt withheld in public process copy]
 
-Zahlen-/Quellenliste für die bearbeiteten Passagen (Detailinventar enthält auch die unverändert übernommenen Zahlen):
+Letzte Ausgaben:
 
-| Aussage | Quelle unter replication/outputs/tables/ |
+[fenced excerpt withheld in public process copy]
+[fenced excerpt withheld in public process copy]
+
+Keine Neuschätzung, kein Netzwerkzugriff, kein Git-/Overleaf-Abgleich und kein `agents/pi.sh`.
+
+## Abnahmekriterien
+
+- **E1 erfüllt als dokumentierte Worker-Prüfung:** Einzelbewertung aller [number withheld] historischen Hunks erhalten in `tasks/T081_validation/rework_20261118/rework_assessment.md`; aktuelle Änderungen in `assessment.md` zugeordnet.
+- **E2 und neue Abstractgrenze erfüllt:** [number withheld] Wörter bei verbundenen, [number withheld] bei getrennten Bindestrich-Komposita. Text und Verfahren stehen in `abstract_counts.json`. Öffentliche Informationsgrenze, fehlender Umgehungsnachweis und möglicher Informationsvorsprung der Aufsicht bleiben sichtbar.
+- **E3 erfüllt:** T088 nennt A-Aktien, lagged adjusted assets, OLS, Firmen-/Halbjahres-FE, definiertes Above×Post, CR1-Firmencluster, **[number withheld] Beobachtungen/[number withheld] Firmen** sowie ergebnisinformierte Spezifikation und Mess-/Selektionsgrenzen.
+- **E4 erfüllt im Revisionsumfang:** Keine T083-/T078-/T079-/T080-Zahlen übernommen; keine Vorwegnahme von T085/T086.
+- **Consistency [number withheld] erfüllt:** **[number withheld] [[number withheld]]** gilt ausdrücklich für Kontrollen mit Vorauszahlungen an jedem Stichtag; Entwicklerdaten unverändert.
+- **Language [number withheld]–[number withheld] erfüllt als Worker-Prüfung:** IPW ausgeschrieben, threshold crossings eingeführt, Δb definiert, T088-Regressor/Clusterung erklärt sowie Bezüge, Sätze und Tabelle korrigiert. Einzelzuordnung: `assessment.md`.
+- **Beide ergänzenden Estimation-Punkte erfüllt:** **[number withheld]** nur für Reporting-IPW, ungewichteten Vergleich auf gleicher Stichprobe und deren Differenz; Frozen-MI weiterhin **[number withheld]**. DR-DiD nennt **[number withheld] stratifizierte Firmenziehungen**, Perzentilintervalle auf gültigen Ziehungen und „unreliable“ unter **[number withheld] Prozent** gültigen Ziehungen. `eq:drdid` ist bytegleich zum Ausgangsstand; PI-Leitzahl **[number withheld]** erhalten.
+- **Leitplanken [number withheld]–[number withheld] erfüllt als Textrevision:** Forschungsfrage, Annahmen, negative DR-DiD, gescheiterte Notch-Vorhersage, fehlende MI-Beschleunigung und begrenzte Vertragsabdeckung bleiben erhalten.
+- **Leitplanke [number withheld] hinsichtlich Quellenzuordnung erfüllt:** Quellenkommentare erhalten; **[number withheld] gezielte Zahlen-/Quellenchecks** bestanden. Ein vollständiger unabhängiger Zahlen-/Tabellenabgleich ist weiterhin **nicht belegt**.
+- **Build/Layout erfüllt:** Haupttext **[number withheld] Seiten**, Framework **[number withheld] ≤ [number withheld]**, Methoden ohne Inline-Tabelle **[number withheld] ≤ [number withheld]** nach dokumentierter Regex-Konvention. Keine übervollen Boxen oder undefinierten Referenzen/Zitate. Physische Seiten [number withheld]–[number withheld] visuell geprüft; Format unverändert.
+- **Schreibbereich/Eingaben erfüllt:** Genau sechs freigegebene Manuskriptdateien geändert; **[number withheld] übrige Proposal-Dateien**, **[number withheld] geschützte Eingaben** und die ursprüngliche Skriptbaseline unverändert. Kartenstatus nicht manuell geändert.
+- **Unabhängige Abschlussreviews: nicht erfüllt / ausstehend.** Worker-Prüfungen ersetzen weder Reviews noch PI-Abnahme.
+
+Zahlenquellen der bearbeiteten Passagen; Quelldateien nachfolgend unter `replication/outputs/tables/`. Das vollständige Absatz-/Quelleninventar einschließlich unveränderter Zahlen steht in `number_inventory.csv`.
+
+| Zahlen/Angaben | Quelldatei |
 |---|---|
-|[number withheld] Entwickler/[number withheld] später delistet | t0[number withheld]_panel_counts.csv |
-|[number withheld] [[number withheld]]; A2.[number withheld] [[number withheld]]; HK6.[number withheld] [[number withheld]]; dünne HK-Vorstützung | t0[number withheld]_hk_control.csv; t0[number withheld]_hk_support.csv |
-|Entwickler-b [number withheld]/[number withheld]; Delta4.[number withheld] [[number withheld]]; Fenster/Bins/Perioden/[number withheld] Ziehungen | t0[number withheld]_excess_mass.csv; t0[number withheld]_delta_b.csv; t0[number withheld]_estimates.csv |
-|Oberhalb-Masse/fehlgeschlagene gemeinsame Vorhersage; mittlere Validierungslücke+[number withheld] | t0[number withheld]_above.csv; t0[number withheld]_notch.csv; t0[number withheld]_noise.csv; t0[number withheld]_noise_calibration.csv |
-|DR-DiD Y1 [number withheld], Y2 [number withheld] samt Intervallen; Eigentümer-/Placebozahlen | t0[number withheld]_drdid.csv; t0[number withheld]_balance.csv; t0[number withheld]_placebo_audit.csv; t0[number withheld]_ownership_bunching.csv |
-|D1[number withheld]pp, Placebo4.[number withheld]pp; [number withheld] Paare/[number withheld] Firmen; Frozen-b3.[number withheld]/[number withheld]; MI-Verschiebung1.[number withheld]/[number withheld]pp | t0[number withheld]_compliance.csv; t0[number withheld]_counterfactual_bunching.csv; t0[number withheld]_mi_shift.csv |
-|[number withheld] Crossings/[number withheld] Firmen, Decomposition-Anteile; Parent-/Debt-Freeze8.[number withheld]/[number withheld]pp; kappa0.[number withheld]/[number withheld] | t0[number withheld]_decomposition_rl1.csv; t0[number withheld]_tests.csv; t0[number withheld]_symmetric.csv; t0[number withheld]_kappa_break_even.csv |
-|[number withheld]/[number withheld] Transaktionen;[number withheld]/[number withheld] Pilot; Kapital0.[number withheld]/[number withheld] Mrd. und Fallzahlen/Anteile | t0[number withheld]_coding.csv; t0[number withheld]_attribution_totals.csv; t0[number withheld]_cash_backing_all.csv; bestehende t0[number withheld]-Outputs und PI-Verifikationskommentare |
-|Dosis [number withheld]/SE0.[number withheld]/p0.[number withheld]; Lieferanten-/Reporting- und Robustheitswerte im unveränderten Ergebnisblock | t0[number withheld]_did_main.csv; t0[number withheld]_pretrend_tests.csv; t0[number withheld]_control_sens.csv; t0[number withheld]_timing.csv; t0[number withheld]_first_stage.csv; t0[number withheld]_reporting_same_sample_bunching.csv |
+| [number withheld] Entwickler, [number withheld] später delistet | `t004_panel_counts.csv` |
+| ΔΔb [number withheld] [[number withheld]]; A [number withheld] [[number withheld]]; HK [number withheld] [[number withheld]]; [number withheld] Kontrollen; Kontrolländerung [number withheld] [[number withheld]]; Robustheit [number withheld] [[number withheld]]; [number withheld] Vorbeobachtungen | `t076_hk_control.csv`, `t076_hk_support.csv`, `t076_hk_roster_summary.csv` |
+| b [number withheld] → [number withheld]; Δb [number withheld] [[number withheld]]; Perioden [number withheld]H1–[number withheld]H2/[number withheld]H2–[number withheld]H2; [number withheld] Ziehungen | `t023_excess_mass.csv`, `t043_delta_b.csv`, `t061_estimates.csv` |
+| Fitgrad [number withheld]; Bin [number withheld]; Bereich [[number withheld]]; Fenster [[number withheld])/[[number withheld]); Placebos [number withheld]/[number withheld] | `t023_excess_mass.csv`, `t063_window.csv` |
+| Validierungslücke [number withheld]; fehlgeschlagene Missing-Mass-Vorhersage | `t063_noise_calibration.csv`, `t063_noise.csv`, `t058_above.csv` |
+| [number withheld] A-Kontrollen; DR-Zeitpunkte Ende [number withheld]/[number withheld] und Outcome-Fenster; [number withheld] Ziehungen/[number withheld]-Prozent-Gültigkeitsgrenze | `t061_estimates.csv`, `t066_drdid.csv`, `t066_balance.csv`; Inferenz zusätzlich gegen `replication/code/23_drdid.R` geprüft |
+| DR-DiD [number withheld] [[number withheld]], [number withheld] [[number withheld]]; Eigentum [number withheld] [[number withheld]], [number withheld]/[number withheld] Firmen; vier Vergleiche, ein bis vier von [number withheld] Placebointervallen; Bunching [number withheld]/[number withheld] und [number withheld] [[number withheld]] | `t066_drdid.csv`, `t066_placebo_audit.csv`, `t066_ownership_bunching.csv` |
+| [number withheld] Reporting-IPW-/Vergleichsziehungen | `t066_reporting_same_sample_bunching.csv` |
+| Compliance-Differenz [number withheld] pp, Placebo [number withheld] pp, Anker Ende [number withheld]; Frozen-MI [number withheld] Ziehungen | `t029_compliance.csv`, `t029_counterfactual_bunching.csv` |
+| T088: rund doppelte Vorzuflüsse; [number withheld] pp [[number withheld]], [number withheld]-Prozent-KI, N=[number withheld]/[number withheld] Firmen, Above bei RL1 >[number withheld] Ende [number withheld] | `t088_primary_table.md`, `t088_descriptives.csv`, Gegencheck `t088_estimates.csv` |
+| Parent-/Debt-Freeze [number withheld]/[number withheld] pp; κ*=[number withheld] | `t058_symmetric.csv`, `t055_kappa_break_even.csv` |
+| [number withheld] von [number withheld] klassifizierbare Transaktionen | `t047_coding.csv` |
 
-Regulatorische Schwellen, Literaturzahlen/-jahre und der zukünftige5[number withheld]-Prüfungen-Termin sind bereits vorhandene institutionelle/Zitations-/Planangaben, keine neuen Schätzergebnisse. Literaturverifikation bleibt beim dokumentierten bisherigen PI-Status. Die [number withheld]-Quellenkommentare in Abstract/Einleitung/Schluss verweisen nun auf T076; der alte T063-Reproduktionswert4.[number withheld] ist hierfür keine Quelle.
+Institutionelle Literaturzahlen, mathematische Konstanten und der bestehende Registry-Plan sind keine neuen empirischen Ergebnisse; ihre bisherigen Quellen-/Planangaben wurden nicht ersetzt.
 
-## [number withheld]. Offene Fragen
+## Offene Fragen
 
-Die kausale Identifikation bleibt ungelöst; klarere Sprache ersetzt keinen glaubwürdigen unbehandelten Verlauf. Auch ein schwacher Vortrendtest beweist keine parallelen Trends. T077–T080 wurden weder als validiert übernommen noch als erledigte finale Robustheit/Vertragsklassifikation dargestellt. Ihre unabhängigen Reviews und nötigen PI-Verifikationen bleiben offen; danach muss insbesondere der finale Registry-Arbeitsplan aktualisiert werden.
+Kausale Attribution bleibt ungelöst: gegenfaktische Vergleichbarkeit, Entwickler-spezifische Schocks, Reportingselektion und dünne HK-Stützung sind nicht ausgeschlossen. Unbekannte Vertragsbedingungen identifizieren weder wirtschaftliche Entschuldung noch versteckte Schulden; T088 bleibt ergebnisinformiert spezifiziert.
 
-T081 benötigt unabhängige consistency-/language-Reviews in frischen Lesesitzungen und ein anderes Tool (Claude) für estimation. Der Worker hat sie gemäß Karte nicht gestartet. Status wurde nicht manuell geändert. Öffentlich ausführbares Replikationsmodul und weitere Metadatenprüfung sind separate Aufgaben.
+Frische unabhängige Consistency-/Language-/Estimation-Reviews und PI-Abnahme stehen aus. T078/T079/T080 und erforderliche PI-Verifikationen bleiben getrennte Abhängigkeiten; T077/T083-Integration gehört zu T085, Schluss-/Registry-Plan zu T086.
 
-Vorgeschlagener AI_USAGE_LOG-Eintrag (außerhalb des Kartenschreibbereichs nicht angewendet): „[number withheld], Codex, T081: auf Basis zweier Gutachten zum eigenen Proposal Identifikationsargument, Theorie-Ergebnis-Abgleich und Aussagegrenzen in sechs LaTeX-Dateien überarbeitet; keine neue Schätzung. Quellen-/Scope-/Buildprüfung und visuelle PDF-Kontrolle dokumentiert. KI-Hilfe bei wissenschaftlicher Argumentation und englischer Formulierung; Anton verantwortet Interpretation und prüft den Text, unabhängige Reviews stehen aus.“
+Die Prozessliste war sandboxbedingt gesperrt. Der unveränderte Anhang wurde kompiliert, aber nicht vollständig erneut visuell geprüft; seine bestehende SongtiSC-Schriftwarnung bleibt. Poppler meldete fehlende schreibbare Fontconfig-Caches, renderte jedoch sämtliche geprüften Seiten. Das lokal fehlende PDF-Skill-Markerskript ist in `skill_runtime_note.md` dokumentiert.
+
+Der KI-Nutzungseintrag liegt als Vorschlag vor; `AI_USAGE_LOG.md` blieb unverändert.

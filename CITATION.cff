@@ -5,6 +5,7 @@ authors:
   - family-names: Wilhelmi
     given-names: Anton
 year: 2026
+version: "v1.1-proposal-submission"
 repository-code: "https://github.com/AW0908/three-red-lines-replication"
 license: MIT
 # Code license; author-owned data/outputs: CC BY 4.0, with third-party exceptions.
