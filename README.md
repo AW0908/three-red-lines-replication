@@ -2,7 +2,7 @@
 
 RL1 denotes the first of China's Three Red Lines, the liability-to-assets cap adjusted for advance receipts. I investigate whether developers targeted the RL1 threshold and which balance-sheet adjustments and capital terms underlie their reported compliance. The answer matters because ratio-based rules work only if reported ratios track risk. I link a test of threshold targeting to accounting counterfactuals and contract evidence.
 
-The results map is being updated to the T087 proposal, with build interfaces from T082 and later accepted aggregate analyses. The website and process documentation are being updated separately; consult the task report for completion status.
+The results map covers every table and figure of the submitted proposal (2 December 2026).
 
 Wind is a licensed financial-data terminal. Task cards record project work; the principal investigator (PI) approves it. See the [research-process guide](process/README.md).
 

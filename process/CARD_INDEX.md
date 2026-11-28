@@ -1,6 +1,6 @@
 # Task-card index
 
-Titles marked translated were translated from German. Status is the latest event in the public approval log snapshot.
+Titles marked translated were translated from German. Status reflects the latest approval event recorded through T100; the public approval log is an earlier snapshot.
 
 | ID | English title | Title | Status |
 | --- | --- | --- | --- |
@@ -99,4 +99,6 @@ Titles marked translated were translated from German. Status is the latest event
 | [T095](tasks/T095.md) | Did developers that met RL1 through minority equity default more often? Onshore defaults and extensions (Wind, [number withheld] Nov) and delisting by compliance route | original English | DELIVERED |
 | [T096](tasks/T096.md) | Website — AI runs and tokens page (aggregated, English) and animated agent architecture; replaces T092 | original English | DELIVERED |
 | [T097](tasks/T097.md) | English sweep of the public repository — code comments, data notes, READMEs; English guide and card index for the German process record | original English | DELIVERED |
-| [T098](tasks/T098.md) | Archive and website to the submitted proposal — results map for every main-text result, new accepted analyses, descriptive framing on the website, process record through [number withheld] November | original English | APPROVED |
+| [T098](tasks/T098.md) | Archive and website to the submitted proposal — results map for every main-text result, new accepted analyses, descriptive framing on the website, process record through [number withheld] November | original English | DELIVERED |
+| [T099](tasks/T099.md) | Final corrections before submission — referee round of [number withheld] November (T087 version), archive link, PI read-through | original English | DELIVERED |
+| [T100](tasks/T100.md) | Closing card before submission — last corrections, PI reading notes, archive record through T100 | original English | DELIVERED |

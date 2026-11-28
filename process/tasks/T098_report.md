@@ -1,44 +1,44 @@
 ## Ergebnis
 
-W4 ist umgesetzt: Die Startseite und ihre Release-Vorlage verwenden die beschreibende Rahmung des Proposals und nennen die Grenzen der Befunde. Der Autorenname wurde aus beiden entfernt. W1–W3 waren laut vorhandenem Bericht bereits abgeschlossen; W5–W7 sind offen.
+Rework [number withheld] von T098 ist umgesetzt: Die Website verlinkt Skripte einzeln, die Results Map ordnet `fig:bunching_date` dem Online-Anhang zu, und die beiden Dokumentationsdateien sind lesbar formatiert. Der vorgeschriebene Release-Check meldet null Fehler. Die erneute Co-PI-Sichtprüfung und die PI-Entscheidung zur Änderung des KI-Protokolls stehen noch aus.
 
 ## Dateien
 
-In diesem Lauf geändert oder angelegt:
+- `public_release/docs/index.html` – einzelne Skriptlinks und korrigierte eingebettete Results Map.
+- `public_release/release/release_tools/site_template.html` – einzelne Skriptlinks in der Vorlage.
+- `public_release/docs/RESULTS_MAP.csv` – Abschnitt und Quelle von `fig:bunching_date` korrigiert.
+- `public_release/docs/REPRODUCIBILITY.md` – Tabellenzeilen zusammengeführt.
+- `public_release/docs/WITHHELD.md` – Einleitung und Gründe für Zurückhaltungen lesbar formatiert.
+- `public_release/release/release_tools/t098_check.py` – Prüfung aller einzelnen Skriptpfade der Results Map ergänzt.
+- `public_release/release/MANIFEST.csv` – durch den Check neu erzeugt.
+- `tasks/T098_validation/security_scan.csv`, `links.csv`, `completeness.csv`, `website_numbers.csv`, `names.csv`, `withheld_conflicts.csv`, `check_summary.json` – erneuerte Prüfbelege.
+- `tasks/T098_report.md` – dieser Bericht.
 
-- `public_release/docs/index.html` – angepasster Website-Text.
-- `public_release/release/release_tools/site_template.html` – entsprechende Anpassungen der Release-Vorlage.
-- `tasks/T098_validation/w4_identity_occurrences.csv` – Fundstellen von Namen, Initialen und GitHub-Nutzer in lesbaren Dateien des übrigen Releases.
-- `tasks/T098_validation/w4_identity_occurrences.txt` – ergänzende Dateiliste der Fundstellen.
-- `tasks/T098_report.md` – aktualisierter Paket- und Prüfstand.
-
-Die Dateien aus W1–W3 sind in `tasks/T098_validation/w2_files.txt` und den Release-Dokumentationen aufgeführt. Dazu gehören die Ergebniskarte, die aggregierten Outputs und das Aggregationsskript für Tabelle [number withheld].
+Firmenspezifische Dateien einschließlich `t047_coding.csv` und `t047_attribution_totals.csv` bleiben aus den in `public_release/docs/WITHHELD.md` genannten Gründen zurückgehalten.
 
 ## Ausführung
 
-Der vorgeschriebene Befehl wurde ausgeführt:
+`PYTHONDONTWRITEBYTECODE=[number withheld] python3 -B public_release/release/release_tools/t0[number withheld]_check.py` endete mit Exit [number withheld]:
 
 [fenced excerpt withheld in public process copy]
 [fenced excerpt withheld in public process copy]
 
-Letzte Ausgabe, Exit [number withheld]:
-
-[fenced excerpt withheld in public process copy]
-[fenced excerpt withheld in public process copy]
-
-Das Prüfskript wird erst in W6 erstellt. Eine Textprüfung bestätigte, dass „Anton“, „Wilhelmi“, „cosmetic“ und „only on paper“ weder in der Startseite noch in der Release-Vorlage vorkommen.
+Zusätzlich geprüft: Die eingebettete Map entspricht mit [number withheld] Zeilen der CSV; alle [number withheld] einzelnen Skriptpfade bestehen, darunter die vier Pfade für Tabelle [number withheld]. Die Markdown-Tabelle in `REPRODUCIBILITY.md` hat durchgehend vier Spalten.
 
 ## Abnahmekriterien
 
-[number withheld]. **Teilweise erfüllt:** Laut bisherigem Bericht haben alle elf W1-Objekte einen Map-Eintrag und eine vorhandene Output-Datei. Tabelle [number withheld] wurde anhand von [number withheld] aggregierten Werten mit dem T087-PDF abgeglichen; der vollständige unabhängige Quellenabgleich steht aus.
-[number withheld]. **Nicht geprüft:** Der vollständige Sicherheitsscan folgt in W6. Die firmenspezifischen T047-Quelldateien bleiben zurückgehalten.
-[number withheld]. **Teilweise erfüllt:** Die geforderte Rahmung und die Vorbehalte sind ergänzt. Der vollständige Zahlenabgleich der Website und ihrer Grafiken steht aus. Neu oder in geändertem Zusammenhang verwendete Zahlen: **[number withheld] %** und **M̄ = [number withheld]** aus T087, Abschnitt [number withheld] und Tabelle [number withheld]; **[number withheld]** Hongkong-Kontrollen aus Abschnitt [number withheld]; **[number withheld] %** als Rechenwert für Wachstum seit [number withheld] aus Abschnitt [number withheld]. Der explorative Vergleich „roughly twice“ steht in Abschnitten [number withheld] und [number withheld]. Die sichtbaren Angaben **[number withheld]** und **[number withheld]** wurden entfernt, da sie nicht als solche im Proposaltext stehen.
-[number withheld]. **Nicht erfüllt:** Prozessnachweis und KI-Zusammenfassung bis zum [number withheld]. November folgen in W5.
-[number withheld]. **Nicht geprüft:** Link- und Sichtprüfung folgen in W6 und W7.
-[number withheld]. **Erfüllt für diesen Lauf:** Kein Commit, Push oder Tag und keine Änderung außerhalb des Schreibbereichs.
+[number withheld]. **Teilweise belegt:** Der Check findet die Dateien und Labels der Gap-Liste. Die als Haupttext markierten Tabellen- und Abbildungslabels wurden mit den Proposal-Quelldateien abgeglichen; `fig:bunching_date` steht nun im Online-Anhang. Eine vollständige erneute Rekonstruktion aller Ergebnisse erfolgte nicht.
+[number withheld]. **Scan erfüllt, materielle Prüfung offen:** Der Sicherheitsscan meldet null Fehler. Er ersetzt keine vollständige unabhängige Herkunftsprüfung sämtlicher veröffentlichter Werte auf Firmenebene und Wind-Felder.
+[number withheld]. **Automatische Prüfung erfüllt:** Der Check meldet null Zahlen- und Namensfehler. In diesem Rework wurden keine neuen Website-Zahlen eingeführt; ein vollständiger semantischer Zahlenabgleich wurde nicht erneut vorgenommen.
+[number withheld]. **Mit zeitlicher Grenze belegt:** Das Original des KI-Protokolls und die Prozesskopie sind bytegleich; der bisherige Prozess-Snapshot endet am [number withheld]. November um [number withheld]:[number withheld]:[number withheld] Uhr. Die Änderung der geschützten Eingabe gegenüber der Baseline bleibt eine PI-Entscheidung.
+[number withheld]. **Lokale Links erfüllt; Sichtprüfung offen:** Der Check meldet null Linkfehler einschließlich der dynamischen Skriptpfade. Die nach Rework [number withheld] vorgesehenen Co-PI-Renderbilder fehlen noch; externe Erreichbarkeit wurde ohne Netz nicht geprüft.
+[number withheld]. **Für diesen Lauf erfüllt:** Kein Commit, Push, Tag oder Aufruf von `agents/pi.sh`; keine beabsichtigte Änderung außerhalb des Schreibbereichs.
 
 ## Offene Fragen
 
-W5–W7 müssen noch ausgeführt werden. Insbesondere sind der vollständige Zahlen-, Sicherheits- und Linkabgleich sowie die Sichtprüfung offen; die eingebettete Results Map der Startseite kann noch veraltet sein. Die Namenssuche erfasste lesbare Textdateien, keine Binärdateien.
+Die Co-PI-Sichtprüfung unter `tasks/T0[number withheld]_validation/copi_render/`, getrennte Reviews und die PI-Abnahme stehen aus. Der Review-Eskalationsgrund zur Änderung von `AI_USAGE_LOG.md` bleibt nach Rework [number withheld] zur Beurteilung durch den PI bestehen; die geschützte Eingabe wurde in diesem Lauf nicht geändert.
 
-`state/website/website_template.html` blieb unverändert und enthält weiterhin die ältere Rahmung und den Autorennamen. Die KI-Nutzung dieses Laufs muss außerhalb des Worker-Schreibbereichs ergänzt werden.
+Nach Prüfung und PI-Abnahme kann der PI selbst ausführen:
+
+[fenced excerpt withheld in public process copy]
+[fenced excerpt withheld in public process copy]

@@ -123,12 +123,9 @@ Table codes: `S` = outside the T084 research snapshot (through T076 plus T077); 
 | outputs/tables/t077_analysis_panel.csv | Firm-specific: Wind panel merge or provenance unclear; conservative exclusion under PI rule 6. Fields: firm_id,date,market,group,rl1,adv_missing,scenario | code/26_identification.R |
 | outputs/tables/t077_protected_files.csv | Firm-specific: Wind panel merge or provenance unclear; conservative exclusion under PI rule 6. Fields: path,md5_before,md5_after,unchanged | code/26_identification.R |
 | outputs/tables/t077_rework1_protected.csv | Firm-specific: Wind panel merge or provenance unclear; conservative exclusion under PI rule 6. Fields: file,sha256_before,sha256_after,unchanged | code/26_identification.R |
-| outputs/tables/t078_all_grid_results.csv | S | P |
 | outputs/tables/t078_author_example.csv | S | P |
 | outputs/tables/t078_author_example_warnings.csv | S | P |
 | outputs/tables/t078_grid_convergence.csv | S | P |
-| outputs/tables/t078_input_coefficients.csv | S | P |
-| outputs/tables/t078_input_covariance.csv | S | P |
 | outputs/tables/t078_protected_files.csv | S | P |
 | outputs/tables/t078_reproducibility.csv | S | P |
 | outputs/tables/t078_solver_messages.csv | S | P |

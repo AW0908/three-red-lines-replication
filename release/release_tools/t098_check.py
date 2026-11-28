@@ -87,7 +87,7 @@ for m in re.finditer(r'(?<![A-Za-z0-9])\d+(?:[.,]\d+)*(?![A-Za-z0-9])',visible):
     n=m.group(); context=' '.join(visible[max(0,m.start()-65):m.end()+65].split())
     summary=json.loads((rel/'docs/data/ai_usage_summary.json').read_text())
     token_share=f"{100*summary['runs_with_tokens']/summary['runs_total']:.1f}"
-    process_exception=(n=='22.5' and n==token_share and visible[m.end():].startswith('% Runs with known tokens') and f"{summary['runs_with_tokens']} / {summary['runs_total']} runs" in visible[m.end():m.end()+80])
+    process_exception=(n==token_share and visible[m.end():].startswith('% Runs with known tokens') and f"{summary['runs_with_tokens']} / {summary['runs_total']} runs" in visible[m.end():m.end()+80])
     nums.append(dict(number=n,context=context,result='PASS' if n in pdf or process_exception else 'FAIL'))
 write('website_numbers.csv',['number','context','result'],nums)
 # Paths listed as withheld must not also be shipped.

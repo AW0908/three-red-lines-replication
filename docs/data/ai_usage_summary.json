@@ -1,8 +1,8 @@
 {
-  "cutoff": "2026-11-24T19:18:49+08:00",
-  "runs_total": 672,
-  "runs_with_tokens": 151,
-  "tokens_known": 16344534,
+  "cutoff": "2026-11-28T16:01:13+08:00",
+  "runs_total": 699,
+  "runs_with_tokens": 156,
+  "tokens_known": 16791328,
   "by_role": {
     "reviewer": {
       "runs_total": 29,
@@ -10,14 +10,14 @@
       "tokens_known": 554814
     },
     "reviewer:consistency": {
-      "runs_total": 149,
-      "runs_with_tokens": 40,
-      "tokens_known": 4164803
+      "runs_total": 157,
+      "runs_with_tokens": 42,
+      "tokens_known": 4289531
     },
     "reviewer:data": {
-      "runs_total": 99,
-      "runs_with_tokens": 20,
-      "tokens_known": 2099223
+      "runs_total": 103,
+      "runs_with_tokens": 21,
+      "tokens_known": 2131601
     },
     "reviewer:estimation": {
       "runs_total": 74,
@@ -25,14 +25,14 @@
       "tokens_known": 450263
     },
     "reviewer:language": {
-      "runs_total": 70,
+      "runs_total": 76,
       "runs_with_tokens": 9,
       "tokens_known": 1010617
     },
     "worker": {
-      "runs_total": 251,
-      "runs_with_tokens": 71,
-      "tokens_known": 8064814
+      "runs_total": 260,
+      "runs_with_tokens": 73,
+      "tokens_known": 8354502
     }
   },
   "by_provider": {
@@ -42,41 +42,41 @@
       "tokens_known": 0
     },
     "claude": {
-      "runs_total": 275,
+      "runs_total": 281,
       "runs_with_tokens": 0,
       "tokens_known": 0
     },
     "codex": {
-      "runs_total": 389,
-      "runs_with_tokens": 151,
-      "tokens_known": 16344534
+      "runs_total": 410,
+      "runs_with_tokens": 156,
+      "tokens_known": 16791328
     }
   },
   "claude_models": {
     "haiku": 1,
-    "model not logged": 41,
+    "model not logged": 47,
     "opus": 117,
     "sonnet": 116
   },
-  "cards_total": 97,
+  "cards_total": 98,
   "cards_by_status": {
-    "DELIVERED": 89,
+    "DELIVERED": 91,
     "?": 3,
-    "PLAN": 4,
-    "EXECUTED": 1
+    "PLAN": 3,
+    "APPROVED": 1
   },
   "review_verdicts": {
     "PASS": 35,
-    "REWORK": 104,
-    "ESCALATE": 42
+    "REWORK": 108,
+    "ESCALATE": 45
   },
   "pi_decisions": {
-    "approve": 181,
+    "approve": 189,
     "accept": 33,
-    "override": 60,
-    "return": 88
+    "override": 62,
+    "return": 94
   },
-  "run_lines": 727,
+  "run_lines": 754,
   "start_notes": 55,
   "paired_notes": 45,
   "unpaired_notes": [
@@ -3662,6 +3662,195 @@
       "token_value": null,
       "source_log": "",
       "source_sha256": ""
+    },
+    {
+      "line_number": 728,
+      "task": "T098",
+      "role": "worker",
+      "timestamp": "2026-11-24 19:20",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 729,
+      "task": "T098",
+      "role": "worker",
+      "timestamp": "2026-11-24 19:23",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 730,
+      "task": "T098",
+      "role": "worker",
+      "timestamp": "2026-11-24 20:22",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 731,
+      "task": "T098",
+      "role": "reviewer:data",
+      "timestamp": "2026-11-24 20:24",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 732,
+      "task": "T098",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-24 20:25",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 734,
+      "task": "T098",
+      "role": "worker",
+      "timestamp": "2026-11-26 13:43",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 735,
+      "task": "T098",
+      "role": "reviewer:data",
+      "timestamp": "2026-11-26 13:44",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 736,
+      "task": "T098",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-26 13:46",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 737,
+      "task": "T098",
+      "role": "worker",
+      "timestamp": "2026-11-26 13:52",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 738,
+      "task": "T098",
+      "role": "reviewer:data",
+      "timestamp": "2026-11-26 13:53",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 739,
+      "task": "T098",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-26 13:54",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 741,
+      "task": "T098",
+      "role": "worker",
+      "timestamp": "2026-11-26 14:44",
+      "token_value": 56381,
+      "source_log": "tasks/T098_worker.log",
+      "source_sha256": "6028ebc43be65a53dda2425ade6bd9f51b66c715d0915d61ad2d026ff299a957"
+    },
+    {
+      "line_number": 742,
+      "task": "T098",
+      "role": "reviewer:data",
+      "timestamp": "2026-11-26 14:46",
+      "token_value": 32378,
+      "source_log": "review/T098_data.log",
+      "source_sha256": "bb9d633a9c4084a91704f83150e3a87499b17105c3e880783c08266020f10da4"
+    },
+    {
+      "line_number": 743,
+      "task": "T098",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-26 14:47",
+      "token_value": 38465,
+      "source_log": "review/T098_consistency.log",
+      "source_sha256": "2780df2e4a77646e0c4e908dce53d22a326de1677d4e156fad69efd037190013"
+    },
+    {
+      "line_number": 745,
+      "task": "T099",
+      "role": "worker",
+      "timestamp": "2026-11-28 14:27",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 746,
+      "task": "T099",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-28 14:29",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 747,
+      "task": "T099",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-28 14:35",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 749,
+      "task": "T099",
+      "role": "worker",
+      "timestamp": "2026-11-28 15:26",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 750,
+      "task": "T099",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-28 15:27",
+      "token_value": null,
+      "source_log": "",
+      "source_sha256": ""
+    },
+    {
+      "line_number": 752,
+      "task": "T099",
+      "role": "worker",
+      "timestamp": "2026-11-28 15:45",
+      "token_value": 233307,
+      "source_log": "tasks/T099_worker.log",
+      "source_sha256": "68d6e933a5027336fac0a44a1ce78e8a34fde660b36e04e73e0fab3e167fa77f"
+    },
+    {
+      "line_number": 753,
+      "task": "T099",
+      "role": "reviewer:consistency",
+      "timestamp": "2026-11-28 15:48",
+      "token_value": 86263,
+      "source_log": "review/T099_consistency.log",
+      "source_sha256": "36ce0bf40b16f4a6c2e83fa05b321543fcbd6c5fdedb78170de44e7d9138f402"
     }
   ],
   "card_status_snapshot": [
@@ -4142,13 +4331,18 @@
     },
     {
       "task": "T098",
-      "status": "EXECUTED",
-      "front_sha256": "c699df6281b5545ed47c17dc81883becc5144edad8607f214a6831d2ad91cd6d"
+      "status": "DELIVERED",
+      "front_sha256": "da6b380b3e841d51164a1e00ce9c15038707c2a2fa6f51b48465471eb086ab93"
     },
     {
       "task": "T099",
-      "status": "PLAN",
-      "front_sha256": "f3b593a91756544bff96225b45662913802dbc2908b1c6e7e23ec52120803d1e"
+      "status": "DELIVERED",
+      "front_sha256": "09242b5f2de0798b01bf5e95e4857572b234cbcb922dc49a2aaa64d8dfd5a2e5"
+    },
+    {
+      "task": "T100",
+      "status": "APPROVED",
+      "front_sha256": "c7ca9b5af9915800b9b8b8738e7b983da97c06fcf66997048ec13857b58ed61b"
     }
   ],
   "unreadable_status_cards": [
